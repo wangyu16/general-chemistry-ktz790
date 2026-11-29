@@ -2,6 +2,8 @@
 kind: document
 format: 1
 title: Chapter 19: Nuclear Chemistry
+measure: normal
+theme: light-neat-3
 }}
 
 # Chapter 19: Nuclear Chemistry
